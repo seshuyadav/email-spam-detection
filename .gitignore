@@ -1,0 +1,17 @@
+# Virtual environment
+.conda/
+env/
+venv/
+ENV/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit / IDE / Logs
+.streamlit/config.toml
+.vscode/
+.idea/
+*.log
